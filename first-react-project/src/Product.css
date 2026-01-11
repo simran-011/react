@@ -1,0 +1,10 @@
+.Product {
+    margin: 2rem;
+    padding: 0.5rem;
+    border: 1px solid rgb(18, 17, 17);
+    border-radius: 2rem;
+    margin-left: 20px;
+    width: 12rem;
+    height: 12rem;
+    text-align: center;
+}
